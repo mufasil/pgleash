@@ -1,0 +1,58 @@
+{
+  "name": "pgleash",
+  "version": "0.1.0",
+  "description": "A Postgres proxy that keeps AI agents on a leash: read-only by default, no DROP or unbounded DELETE, row caps, off-limits tables and columns, and an audit log.",
+  "type": "module",
+  "bin": {
+    "pgleash": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "!dist/**/*.test.*",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=1 test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "postgres",
+    "postgresql",
+    "ai-agents",
+    "mcp",
+    "guardrails",
+    "proxy",
+    "claude-code",
+    "cursor",
+    "llm",
+    "database-security"
+  ],
+  "author": "Mufasil Iqbal",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "libpg-query": "^18.3.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "embedded-postgres": "^18.7.0-beta.19",
+    "typescript": "^7.0.2"
+  }
+}
