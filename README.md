@@ -1,5 +1,7 @@
 # pgleash
 
+[![CI](https://github.com/mufasil/pgleash/actions/workflows/ci.yml/badge.svg)](https://github.com/mufasil/pgleash/actions/workflows/ci.yml)
+
 A Postgres proxy that keeps AI agents on a leash.
 
 Point your coding agent at pgleash instead of at your database. pgleash parses every statement with Postgres's own parser and stops the dangerous ones before they reach the server. Reads go through. `DROP`, `TRUNCATE`, a `DELETE` with no `WHERE`, writes hidden inside a CTE or an `EXPLAIN ANALYZE`, and the stacked `COMMIT;` trick do not.
