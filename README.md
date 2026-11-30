@@ -6,6 +6,10 @@ A Postgres proxy that keeps AI agents on a leash.
 
 Point your coding agent at pgleash instead of at your database. pgleash parses every statement with Postgres's own parser and stops the dangerous ones before they reach the server. Reads go through. `DROP`, `TRUNCATE`, a `DELETE` with no `WHERE`, writes hidden inside a CTE or an `EXPLAIN ANALYZE`, and the stacked `COMMIT;` trick do not.
 
+![psql connected through pgleash: a count runs, while DELETE, DROP and a denied column come back as Postgres errors](https://raw.githubusercontent.com/mufasil/pgleash/main/docs/demo.gif)
+
+Or try the rules without a database:
+
 ```
 $ npx pgleash check "SELECT 1; COMMIT; DROP TABLE users"
 blocked [multi-statement]: send one statement at a time (this query has 3)
