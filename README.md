@@ -1,6 +1,6 @@
 # pgleash
 
-[![CI](https://github.com/mufasil/pgleash/actions/workflows/ci.yml/badge.svg)](https://github.com/mufasil/pgleash/actions/workflows/ci.yml)
+[![CI](https://github.com/mufasil/pgleash/actions/workflows/ci.yml/badge.svg)](https://github.com/mufasil/pgleash/actions/workflows/ci.yml) [![pgleash MCP server](https://glama.ai/mcp/servers/mufasil/pgleash/badges/score.svg)](https://glama.ai/mcp/servers/mufasil/pgleash)
 
 A Postgres proxy that keeps AI agents on a leash.
 

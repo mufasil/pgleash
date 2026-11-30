@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mufasil/pgleash",
+  "title": "pgleash",
+  "description": "Postgres proxy for AI agents: read-only by default, blocks DROP and unbounded DELETE, caps rows.",
+  "repository": {
+    "url": "https://github.com/mufasil/pgleash",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/mufasil/pgleash",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "pgleash",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "PGLEASH_UPSTREAM",
+          "description": "Connection string of the real database, ideally a least-privilege role",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 {
   "name": "pgleash",
-  "version": "0.1.0",
+  "mcpName": "io.github.mufasil/pgleash",
+  "version": "0.1.1",
   "description": "A Postgres proxy that keeps AI agents on a leash: read-only by default, no DROP or unbounded DELETE, row caps, off-limits tables and columns, and an audit log.",
   "type": "module",
   "bin": {
