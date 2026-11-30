@@ -166,6 +166,10 @@ npm run build
 
 The tests run a real Postgres with TLS, connect through pgleash with node-postgres, and check each guardrail end to end. They also cover the CLI and MCP mode.
 
+## Security
+
+If a query gets past the rules, please open an issue. For anything that exposes credentials or another session, see [SECURITY.md](SECURITY.md) for private reporting.
+
 ## License
 
 MIT
